@@ -1,0 +1,6 @@
+Backend Engineering and API Design
+
+A REST API is an application programming interface that conforms to the constraints of REST architectural style.
+PostgreSQL is a powerful, open source object-relational database system with over 35 years of active development.
+FastAPI is a modern, fast (high-performance), web framework for building APIs with Python 3.8+ based on standard Python type hints.
+System design involves defining the architecture, modules, interfaces, and data for a system to satisfy specified requirements.

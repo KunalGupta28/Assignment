@@ -1,0 +1,6 @@
+Machine Learning by Tom Mitchell
+
+Chapter 1: Introduction to Machine Learning
+Machine learning is the study of computer algorithms that improve automatically through experience.
+Gradient descent is an optimization algorithm used to minimize some function by iteratively moving in the direction of steepest descent.
+Neural networks are computing systems inspired by the biological neural networks that constitute animal brains.

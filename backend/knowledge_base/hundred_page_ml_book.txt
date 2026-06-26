@@ -1,0 +1,5 @@
+The Hundred-Page Machine Learning Book
+
+Supervised learning involves learning a function that maps an input to an output based on example input-output pairs.
+Support Vector Machines (SVMs) are supervised learning models with associated learning algorithms that analyze data for classification and regression analysis.
+Random Forests operate by constructing a multitude of decision trees at training time and outputting the class that is the mode of the classes.
